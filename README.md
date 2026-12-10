@@ -53,3 +53,18 @@ The fifth query focuses on skills appearing in more than 50 postings with report
 - Salary and demand answer different questions: a skill may have a high average salary but appear in relatively few postings.
 - Filtering to postings with reported annual salaries and applying a minimum posting count helps make skill comparisons more useful.
 - SQL analysis can turn raw job posting data into practical insights about roles, compensation, and skills.
+
+
+## Visualizations
+
+### Top-Paying Remote Jobs
+
+![Top 10 remote Data Analyst jobs by annual salary](images/top-paying-jobs.svg)
+
+### Most In-Demand Skills
+
+![Most in-demand Data Analyst skills](images/most-in-demand-skills.svg)
+
+### Salary for In-Demand Skills
+
+![Average salary for skills with more than 50 postings](images/salary-and-demand.svg)
